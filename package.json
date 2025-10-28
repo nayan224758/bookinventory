@@ -1,0 +1,14 @@
+{
+  "name": "book-inventory-fullstack",
+  "version": "1.0.0",
+  "description": "Full-Stack Book Inventory CRUD Application",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "start-backend": "cd backend && npm start",
+    "start-frontend": "cd frontend && npm start",
+    "dev-backend": "cd backend && npm run dev"
+  },
+  "keywords": ["book", "inventory", "crud", "fullstack", "react", "nodejs", "mongodb"],
+  "author": "",
+  "license": "ISC"
+}
