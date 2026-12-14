@@ -256,8 +256,6 @@ This project is created for educational purposes.
 
 ## 👨‍💻 Author
 
-Student Project - Full-Stack Development Exam
-
----
+Nayan Maria Shojo - Full-Stack Development Exam
 
 Made with ❤️ using React, Node.js, and MongoDB
